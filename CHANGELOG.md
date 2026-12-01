@@ -1,5 +1,15 @@
 # Changelog
 
+## [4.0.1](https://github.com/alrayyes/pipeline-analytics-sdk-python/compare/v4.0.0...v4.0.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* Bump httpx2 from 2.16.0 to 2.16.2 ([#151](https://github.com/alrayyes/pipeline-analytics-sdk-python/issues/151)) ([3b3b315](https://github.com/alrayyes/pipeline-analytics-sdk-python/commit/3b3b31521971cf88a26e49f740bff28c82ff96a1))
+* Bump mkdocs-material from 9.8.1 to 9.8.2 ([#153](https://github.com/alrayyes/pipeline-analytics-sdk-python/issues/153)) ([b85f3d7](https://github.com/alrayyes/pipeline-analytics-sdk-python/commit/b85f3d713e00f67135126fe43d0fbd7a6e847c73))
+* Bump ruff from 0.17.4 to 0.17.5 ([#150](https://github.com/alrayyes/pipeline-analytics-sdk-python/issues/150)) ([ce601d8](https://github.com/alrayyes/pipeline-analytics-sdk-python/commit/ce601d85bf9bd77f9b47bfc9a82775a5e7287492))
+* Bump ruff from 0.17.5 to 0.17.6 ([#154](https://github.com/alrayyes/pipeline-analytics-sdk-python/issues/154)) ([4a2f0f8](https://github.com/alrayyes/pipeline-analytics-sdk-python/commit/4a2f0f83f434485c19f37a1be2c107be5ffd4ab0))
+
 ## [4.0.0](https://github.com/alrayyes/pipeline-analytics-sdk-python/compare/v3.0.16...v4.0.0) (2026-11-12)
 
 
