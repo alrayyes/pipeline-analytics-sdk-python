@@ -5,10 +5,14 @@ updates:
     schedule:
       interval: weekly
     commit-message:
-      # Ships in the published package - a bump here is a change to what
-      # ships whether or not it's security-relevant, so fix: cuts a patch
-      # the same way any other fix does (rules/releases.md).
+      # A `project.dependencies` bump changes what the published package
+      # pulls in, so it's fix: and cuts a patch, security-relevant or not
+      # (rules/release-bots.md). A bump in `dependency-groups` or of the build
+      # backend adds nothing to what users install, so it's chore: and cuts
+      # no release. If a generator bump changes the generated client, turn
+      # off that pull request's auto-merge and squash it under a fix: subject.
       prefix: fix
+      prefix-development: chore
 
   - package-ecosystem: bun
     directory: /
