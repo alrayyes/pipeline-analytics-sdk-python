@@ -32,7 +32,8 @@ class Repo:
                 storage" -- never the full value).
             ingestion_status (IngestionStatus):
             forgejo_instance_url (str | Unset): Set only when forge is forgejo.
-            ingestion_status_reason (str | Unset): Set when ingestionStatus is degraded.
+            ingestion_status_reason (str | Unset): Set when ingestionStatus is degraded. A token the forge's error repeats
+                reads "[redacted]".
      """
 
     id: str
