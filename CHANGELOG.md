@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.0.5](https://github.com/alrayyes/pipeline-analytics-sdk-python/compare/v4.0.4...v4.0.5) (2026-12-02)
+
+
+### Bug Fixes
+
+* regenerate client from updated pipeline-analytics spec ([#177](https://github.com/alrayyes/pipeline-analytics-sdk-python/issues/177)) ([41e9fb1](https://github.com/alrayyes/pipeline-analytics-sdk-python/commit/41e9fb1c338b7155fe00933200a0a811bdd71279))
+
 ## [4.0.4](https://github.com/alrayyes/pipeline-analytics-sdk-python/compare/v4.0.3...v4.0.4) (2026-12-02)
 
 
